@@ -1,0 +1,9 @@
+# recordings and results stay private
+*.c3d
+*.npz
+output/
+demo/
+
+__pycache__/
+.venv/
+.ipynb_checkpoints/

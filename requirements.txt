@@ -1,0 +1,4 @@
+ezc3d>=1.5
+numpy>=1.24
+scipy>=1.11
+matplotlib>=3.7
